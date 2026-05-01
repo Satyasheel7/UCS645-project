@@ -1,0 +1,2 @@
+particles,sequential_ms,parallel_ms,sequential_fps,parallel_fps,speedup_seq_over_par
+4000,69.637600,33.594200,14.360100,29.767000,2.072905
